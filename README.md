@@ -1,16 +1,50 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# EMI Calculator
 
-Currently, two official plugins are available:
+An interactive and modern EMI (Equated Monthly Installment) Calculator built with React and Vite. This tool helps users estimate their monthly loan payments, total interest, and down payment for any asset purchase, such as a car, home, or gadget.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Real-time EMI Calculation:** Instantly see your monthly EMI as you adjust loan amount, interest rate, processing fee, down payment, and tenure.
+- **Interactive Sliders & Inputs:** Easily modify values using sliders and input fields for a smooth user experience.
+- **Breakdown Summary:** View a detailed breakdown of principal, total interest, and down payment.
+- **Responsive UI:** Clean, modern, and mobile-friendly design.
+- **Customizable Tenure:** Choose from multiple tenure options (12, 24, 36, 48, 60 months).
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How It Works
 
-## Expanding the ESLint configuration
+1. **Enter the total cost of the asset.**
+2. **Set the interest rate and processing fee.**
+3. **Adjust the down payment and EMI using sliders.**
+4. **Select the desired tenure (in months).**
+5. **View the calculated EMI, total interest, and payment breakdown instantly.**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> *Note: This calculator provides an indicative EMI. Actual values may vary based on lender policies.*
+
+## Getting Started
+
+1. **Install dependencies:**
+	```bash
+	npm install
+	```
+2. **Run the development server:**
+	```bash
+	npm run dev
+	```
+3. Open [http://localhost:5173](http://localhost:5173) in your browser to use the app.
+
+## Project Structure
+
+- `src/App.jsx` — Main application logic and UI
+- `src/InputField.jsx`, `src/RangeInput.jsx` — Reusable input components
+- `public/` — Static assets
+
+## Technologies Used
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS](https://tailwindcss.com/) (for styling)
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
